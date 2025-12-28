@@ -1,0 +1,27 @@
+Title: FYP_Proposal_AI_Based_Defect_Prediction
+
+Summary:
+Final Year Project Proposal
+ Project Title: AI-Based Software Defect Prediction System
+1 Introduction
+Modern software systems are becoming increasingly complex, which increases the risk of defects Identifying defect-prone modules early can significantly reduce development cost and improve
+software quality This project proposes an AI-based system to predict software defects before
+deployment 2
+
+Keywords:
+machine learning, python, developers and testers to focus on
+high-risk areas, machine learning algorithms to analyze historical software metrics
+and code attributes to predict defect-prone modules, real-time, ai, teams
+reduce failure rates and testing effort, deep learning
+
+Problems Identified:
+
+
+Solutions:
+teams
+reduce failure rates and testing effort, developers and testers to focus on
+high-risk areas, machine learning algorithms to analyze historical software metrics
+and code attributes to predict defect-prone modules
+
+Technologies:
+machine learning, python, real-time, ai, deep learning

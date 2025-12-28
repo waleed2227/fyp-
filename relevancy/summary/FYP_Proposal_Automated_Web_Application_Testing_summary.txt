@@ -1,0 +1,21 @@
+Title: FYP_Proposal_Automated_Web_Application_Testing
+
+Summary:
+Final Year Project Proposal
+ Project Title: Automated Web Application Testing Platform
+1 Introduction
+Software testing is a critical phase of software development Many organizations still rely on manual
+testing, which is time-consuming and prone to human errors This project aims to automate the
+testing process for web applications to improve accuracy, efficiency, and reliability 2
+
+Keywords:
+python, mobile, ai, reliable test execution and reporting, web
+
+Problems Identified:
+
+
+Solutions:
+reliable test execution and reporting
+
+Technologies:
+python, ai, mobile, web

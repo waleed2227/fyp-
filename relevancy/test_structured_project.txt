@@ -1,0 +1,7 @@
+Project Title: Smart Healthcare Monitoring System
+
+Technologies: IoT, Python, Flask, React, TensorFlow, Arduino, MongoDB, WebSocket
+
+Summary: A comprehensive healthcare monitoring system that uses IoT sensors to track patient vitals in real-time. The system includes wearable devices that continuously monitor heart rate, blood pressure, oxygen levels, and body temperature. Data is transmitted to a cloud-based platform where machine learning algorithms analyze patterns and detect anomalies. Healthcare providers receive instant alerts for critical conditions through a responsive web dashboard. The system also provides predictive analytics to identify potential health risks before they become serious.
+
+Application Scope: Healthcare Technology

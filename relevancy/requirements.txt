@@ -1,0 +1,40 @@
+# Flask and Web Framework
+Flask==3.0.0
+flask-cors==4.0.0
+Werkzeug==3.0.1
+
+# Machine Learning and NLP - Core AI Models
+# UPGRADED: sentence-transformers for better SBERT model support
+sentence-transformers==2.3.1
+spacy==3.7.2
+torch==2.1.0
+transformers==4.36.0
+
+# Data Processing
+pandas==2.1.3
+numpy==1.26.2
+openpyxl==3.1.2
+pdfplumber==0.11.8
+
+# Utilities
+python-dotenv==1.0.0
+requests==2.31.0
+
+# Machine Learning Support
+scikit-learn==1.3.2
+
+# Additional NLP and Text Processing
+nltk==3.8.1
+textblob==0.17.1
+
+# Performance and Optimization
+gunicorn==21.2.0
+
+# Development Tools
+python-dateutil==2.8.2
+
+# OPTIONAL: For production deployment (uncomment when ready)
+# redis==5.0.1              # Caching
+# celery==5.3.4             # Async task queue
+# psycopg2-binary==2.9.9    # PostgreSQL
+# faiss-cpu==1.7.4          # Fast similarity search (or faiss-gpu for GPU)

@@ -1,0 +1,33 @@
+Title: FYP_Proposal_Expanded_Full
+
+Summary:
+FinalYearProjectProposal
+FinalYearProjectProposal
+Date:31stJuly2025
+ProductTitle:
+DeepLearning-PoweredSmartLicensePlateDetectionSystemforNon-StandardPakistani
+Plates
+Keywords:
+AutomaticNumberPlateRecognition(ANPR),YOLOv8,EasyOCR,SmartSurveillance,Real-
+TimeObjectDetection,DeepLearning,OpticalCharacterRecognition,EdgeComputing,
+FastAPI,SmartParkingSystems
+DomainoftheProduct:
+ArtificialIntelligence(AI),ComputerVision,IntelligentTransportationSystems(ITS),
+InternetofThings(IoT),SmartSecuritySystems
+Supervisor’sName:
+Mr M Zaman
+StudentInformation(WriteinBLOCKLETTERSONLY)
+|Sr |StudentID|Name |Email |Mobile
+170139309M FasihMalhi70139309@student
+
+Keywords:
+encryption, ai, mobile, iot
+
+Problems Identified:
+
+
+Solutions:
+
+
+Technologies:
+mobile, ai, encryption, iot

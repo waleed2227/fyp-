@@ -1,0 +1,68 @@
+Title: FINAL_YEAR_1_1_2_1_1
+
+Summary:
+Project  Description  
+ScholarIQ is an AI -powered web platform designed to simplify and personalize the process of 
+discovering international scholarships The system uses intelligent algorithms to recommend 
+scholarships tailored to a student's academic profile, nationality, and educational goals Instead of storing or hosting listings manually, ScholarIQ  connects students directly to verified 
+external sources through trusted URLs With smart filters for country (e g
+
+Keywords:
+mobile, students  pursue  education  abroad  confidently  
+ 
+Root  Causes of the Problem  
+1, python, global  education  access  
+ 
+Scientific  Area  / Project  Type  
+ Artificial  Intelligence  (AI) 
+ Web Development  
+ Recommender  Systems  
+ Natural  Language  Processing  (NLP)  
+ Educational  Technology  (EdTech)  
+ 
+References  (Websites  & Tools)  
+ ScholarshipsAds, web, api, ai, nlp, of the Problem  
+1, react, a centralized, tracking, alerts  and accurate  info to plan better  
+ Improves  Success  Rates  – Personalized  suggestions  = higher  chance  of selection  
+ Supports  Global  Mobility – Helps  students  pursue  education  abroad  confidently  
+ 
+Root  Causes of the Problem  
+1, regions by making the scholarship discovery process easier, intelligent algorithms to recommend 
+scholarships tailored to a student's academic profile, official URLs 
+only, countries  (e, chatbot, Global  Mobility – Helps  students  pursue  education  abroad  confidently  
+ 
+Root  Causes of the Problem  
+1, desktop
+
+Problems Identified:
+a centralized
+
+Solutions:
+official URLs 
+only, alerts  and accurate  info to plan better  
+ Improves  Success  Rates  – Personalized  suggestions  = higher  chance  of selection  
+ Supports  Global  Mobility – Helps  students  pursue  education  abroad  confidently  
+ 
+Root  Causes of the Problem  
+1, students  pursue  education  abroad  confidently  
+ 
+Root  Causes of the Problem  
+1, global  education  access  
+ 
+Scientific  Area  / Project  Type  
+ Artificial  Intelligence  (AI) 
+ Web Development  
+ Recommender  Systems  
+ Natural  Language  Processing  (NLP)  
+ Educational  Technology  (EdTech)  
+ 
+References  (Websites  & Tools)  
+ ScholarshipsAds, Global  Mobility – Helps  students  pursue  education  abroad  confidently  
+ 
+Root  Causes of the Problem  
+1, intelligent algorithms to recommend 
+scholarships tailored to a student's academic profile, of the Problem  
+1, regions by making the scholarship discovery process easier, countries  (e
+
+Technologies:
+react, python, web, tracking, api, mobile, ai, chatbot, nlp, desktop

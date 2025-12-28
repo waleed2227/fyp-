@@ -1,0 +1,32 @@
+Title: FYP_Proposal_Expanded
+
+Summary:
+Final Year Project Proposal
+Date: 31st July 2025
+Product Title
+Deep Learning-Powered Smart License Plate Detection System for Non-Standard Pakistani Plates
+Keywords
+Automatic Number Plate Recognition (ANPR), YOLOv8, EasyOCR, Smart Surveillance, Real-Time
+Object Detection, Deep Learning, Optical Character Recognition, Edge Computing, FastAPI, Smart
+Parking Systems
+Domain of the Product
+Artificial Intelligence (AI), Computer Vision, Intelligent Transportation Systems (ITS), Internet of
+Things (IoT), Smart Security Systems
+Supervisors Name
+Mr M Zaman
+Problem Identification
+Manual vehicle monitoring systems are inefficient, error-prone, and fail to scale for modern traffic
+and security demands Product Market Analysis
+The global ANPR market is expected to reach $6 5 billion by 2027
+
+Keywords:
+live, ai, computer vision, YOLOv8n variant, EasyOCR, deep learning, iot, real-time
+
+Problems Identified:
+
+
+Solutions:
+EasyOCR, YOLOv8n variant
+
+Technologies:
+live, ai, computer vision, deep learning, iot, real-time

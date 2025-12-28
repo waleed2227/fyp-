@@ -1,0 +1,35 @@
+Title: Tech_Hathyaar_Proposal_With_Names
+
+Summary:
+TechHathyaar
+BusinessProposal
+GroupMembers:
+•SyedAliAsjad
+•YaseenLiaqat
+•FasihMalhi
+•ZainIlyas
+•WaleedAbdulGhafar
+ExecutiveSummary
+TechHathyaarisPakistan’sfirstAI-poweredjob-readinessandrapid-upskillingplatform
+designedspecificallyforCSstudents,freshgraduates,andyoungprofessionals Ratherthan
+longacademiccourses,TechHathyaardeliversshort2-hourmicro-skillmodules,
+personalizedAI-generatedlearningpaths,instantdeployableprojecttemplates,andreal
+mentorshipfromPakistanisoftwareengineers TheplatformfillsPakistan’sbiggest
+educationalgap:universitiesteachtheory,butcompaniesdemandjob-readyskills By
+localizingcontent,providingmentorship,andofferingaffordablepricing,TechHathyaar
+becomesaunique,practicalalternativetoCoursera,Udemy,andYouTube—designedfor
+realemployability TL;DR
+APakistan-focusedjob-readinessplatformoffering2-hourmicro-skills,AI-roadmaps,and
+realmentorshiptomakeCSstudentsemployablefast
+
+Keywords:
+CourseraandUdemy, ai, localizedmicro-learninganddirectmentorship
+
+Problems Identified:
+CourseraandUdemy
+
+Solutions:
+localizedmicro-learninganddirectmentorship
+
+Technologies:
+ai
